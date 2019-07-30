@@ -17,10 +17,13 @@ https://canvas.uw.edu/groups/389066/files/folder/Weather%20Project?preview=57548
 https://canvas.uw.edu/groups/389066/files/folder/Weather%20Project?preview=57548683
 **(State Machine Diagrams)**
 https://canvas.uw.edu/groups/389066/files/folder/Weather%20Project?preview=57548498
-(GUI Design Sketches)
+**(GUI Design Sketches)**
 https://canvas.uw.edu/groups/389066/files/folder/Weather%20Project?preview=57627904
-(System/User Test Cases)
+**(System/User Test Cases)**
 https://canvas.uw.edu/groups/389066/files/folder/Weather%20Project/User%20Test%20Case?preview=57629180
 https://canvas.uw.edu/groups/389066/files/folder/Weather%20Project/User%20Test%20Case?preview=57629179
-(Unit/Component Test Cases)
+https://canvas.uw.edu/groups/389066/files/folder/Weather%20Project/System%20Test%20Case?preview=57630172
+https://github.com/RomanKucheryavyy/Weather-Station/tree/master
+**(Unit/Component Test Cases)**
+https://github.com/RomanKucheryavyy/Weather-Station/tree/master
 
